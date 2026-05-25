@@ -1,0 +1,202 @@
+<section class="order pt-5 pb-5">
+  <div class="container wow animate__zoomIn">
+    <div class="col-10 col-lg-6 mx-auto mb-5">
+      <h2 class="text-center fw-bold text-black mb-5"  *ngIf="orderCreateSuccess">Сделать заказ</h2>
+      <p *ngIf="!orderCreateSuccess"
+        id="thanks"
+        class=" text-center fs-3 p-5 border border-primary border-3 text-success rounded-3 hvr-float-shadow"
+      >
+        Спасибо за заказ! Мы свяжемся с вами в ближайшее время!
+      </p>
+      <form *ngIf="orderCreateSuccess"
+        id="orderForm"
+        class="needs-validation mt-2"
+        novalidate=""
+        [formGroup]="orderForm"
+      >
+        <div class="row g-3">
+          <div class="col-md-12">
+            <label for="tea" class="form-label">Товар</label>
+            <input
+           
+              type="text"
+              class="form-control"
+              id="tea"
+              placeholder=""
+              value="{{productTitle}}"
+                 disabled
+            />
+            <div class="invalid-feedback">Обязательное поле.</div>
+          </div>
+
+          <div class="col-md-12">
+            <label for="comment" class="form-label">Комментарий к заказу</label>
+            <textarea
+            formControlName="comment"
+              type="text"
+              class="form-control"
+              id="comment"
+              placeholder=""
+            >
+            </textarea>
+          </div>
+
+          <div class="col-md-4">
+            <label
+              for="firstName"
+              class="form-label"
+              [class]="{ 'text-danger': isInvalid('firstName') }"
+              >Имя</label
+            >
+            <input
+              formControlName="firstName"
+              type="text"
+              class="form-control"
+              id="firstName"
+            />
+            <div *ngIf="isInvalid('firstName')">
+              <div class="text-danger" *ngIf="firstName?.errors?.['required']">
+                Обязательное поле
+              </div>
+              <div class="text-danger" *ngIf="firstName?.errors?.['pattern']">
+                Можно вводить только буквы
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <label
+              for="lastName"
+              class="form-label"
+              [class]="{ 'text-danger': isInvalid('lastName') }"
+              >Фамилия</label
+            >
+            <input
+              formControlName="lastName"
+              type="text"
+              class="form-control"
+              id="lastName"
+              placeholder=""
+              value=""
+            />
+            <div *ngIf="isInvalid('lastName')">
+              <div class="text-danger" *ngIf="lastName?.errors?.['required']">
+                Обязательное поле
+              </div>
+              <div class="text-danger" *ngIf="lastName?.errors?.['pattern']">
+                Можно вводить только буквы
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <label
+              for="phone"
+              class="form-label"
+              [class]="{ 'text-danger': isInvalid('phone') }"
+              >Телефон</label
+            >
+            <input
+              formControlName="phone"
+              type="text"
+              class="form-control"
+              id="phone"
+              placeholder=""
+              value=""
+            />
+            <div *ngIf="isInvalid('phone')">
+              <div class="text-danger" *ngIf="phone?.errors?.['required']">
+                Обязательное поле
+              </div>
+              <div class="text-danger" *ngIf="phone?.errors?.['pattern']">
+                Некорректный номер телефона
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <label
+              for="country"
+              class="form-label"
+              [class]="{ 'text-danger': isInvalid('country') }"
+              >Страна</label
+            >
+            <input
+              formControlName="country"
+              type="text"
+              class="form-control"
+              id="country"
+              placeholder=""
+              value=""
+            />
+            <div *ngIf="isInvalid('country')">
+              <div class="text-danger" *ngIf="country?.errors?.['required']">
+                Обязательное поле
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <label
+              for="index"
+              class="form-label"
+              [class]="{ 'text-danger': isInvalid('index') }"
+              >Индекс</label
+            >
+            <input
+              formControlName="index"
+              type="text"
+              class="form-control"
+              id="index"
+              placeholder=""
+              value=""
+            />
+            <div *ngIf="isInvalid('index')">
+              <div class="text-danger" *ngIf="index?.errors?.['required']">
+                Обязательное поле
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <label
+              for="address"
+              class="form-label"
+              [class]="{ 'text-danger': isInvalid('address') }"
+              >Адрес</label
+            >
+            <input
+              formControlName="address"
+              type="text"
+              class="form-control"
+              id="address"
+              placeholder=""
+            />
+            <div *ngIf="isInvalid('address')">
+              <div class="text-danger" *ngIf="address?.errors?.['required']">
+                Обязательное поле
+              </div>
+              <div class="text-danger" *ngIf="address?.errors?.['pattern']">
+                Недопустимые символы
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row ps-2 pe-2 gx-3">
+          <button
+            id="submitOrder"
+            class="col-md-3 mt-4 btn btn-primary btn-lg fs-6 border-0 hvr-float-shadow"
+            type="submit"
+            (click)="createOrder()"
+          >
+            Отправить
+          </button>
+           <div class="text-danger" *ngIf="errorSendData">
+                 Произошла ошибка. Попробуйте еще раз.
+              </div>
+        
+        </div>
+      </form>
+    </div>
+  </div>
+</section>

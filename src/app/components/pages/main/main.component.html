@@ -1,0 +1,140 @@
+
+<section>
+  <div class="container pt-4 pb-4">
+    <div class="slider pt-lg-5 pb-lg-5 wow animate__zoomIn">
+      <swiper-container #swiperRef swiperElement [config]="config" init="true">
+        <swiper-slide *ngFor="let slide of slides" class="slide">
+          <img src="../../../../assets/images/{{ slide }}" alt="Слайд" />
+        </swiper-slide>
+      </swiper-container>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="pt-4 pb-4">
+  <div class="container pt-5 pb-5">
+    <h2 class="text-center fw-bold text-black mb-5">
+      Ответы на часто задаваемые вопросы
+    </h2>
+    <div class="col-lg-8 mx-auto">
+      <div id="accordion">
+        <mat-accordion>
+          <mat-expansion-panel expanded="true">
+            <mat-expansion-panel-header >
+              <mat-panel-title>
+                <h3
+                  class="fw-bold  wow animate__headShake hvr-shadow-radial border-0"
+                  data-wow-offset="50"
+                >
+                  Собираете ли вы подарочные боксы?
+                </h3></mat-panel-title
+              >
+            </mat-expansion-panel-header>
+            <p>
+              Да, у нас есть такая услуга. Мы можем собрать подарочный бокс на
+              любой вкус, объем и стоимость!
+            </p>
+          </mat-expansion-panel>
+
+          <mat-expansion-panel>
+            <mat-expansion-panel-header>
+              <mat-panel-title>
+                <h3
+                  class="fw-bold wow animate__headShake hvr-shadow-radial border-0"
+                  data-wow-offset="50"
+                >
+                  Сколько у вас разновидностей чая?
+                </h3></mat-panel-title
+              >
+            </mat-expansion-panel-header>
+            <p>
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+              Voluptate providenincidunt rem excepturi sint ab minima nisi
+              facere porro nobis quidem.
+            </p>
+          </mat-expansion-panel>
+
+          <mat-expansion-panel>
+            <mat-expansion-panel-header>
+              <mat-panel-title>
+                <h3
+                  class="fw-bold  wow animate__headShake hvr-shadow-radial border-0"
+                  data-wow-offset="50"
+                >
+                  В какой срок осуществляется доставка?
+                </h3></mat-panel-title
+              >
+            </mat-expansion-panel-header>
+            <p>
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+              Voluptate providenincidunt rem excepturi sint ab minima nisi
+              facere porro nobis quidem.
+            </p>
+          </mat-expansion-panel>
+
+          <mat-expansion-panel>
+            <mat-expansion-panel-header>
+              <mat-panel-title>
+                <h3
+                  class="fw-bold  wow animate__headShake hvr-shadow-radial border-0"
+                  data-wow-offset="50"
+                >
+                  Сколько у вас разновидностей чая?
+                </h3></mat-panel-title
+              >
+            </mat-expansion-panel-header>
+            <p>
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+              Voluptate providenincidunt rem excepturi sint ab minima nisi
+              facere porro nobis quidem.
+            </p>
+          </mat-expansion-panel>
+
+          <mat-expansion-panel>
+            <mat-expansion-panel-header>
+              <mat-panel-title>
+                <h3
+                  class="fw-bold wow animate__headShake hvr-shadow-radial border-0"
+                  data-wow-offset="50"
+                >
+                  Какого объема у вас пачки чая?
+                </h3></mat-panel-title
+              >
+            </mat-expansion-panel-header>
+            <p>
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+              Voluptate providenincidunt rem excepturi sint ab minima nisi
+              facere porro nobis quidem.
+            </p>
+          </mat-expansion-panel>
+        </mat-accordion>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+         <a class="navbar-brand"  routerLink="/">
+        <img src="../assets/images/Logo.png" alt="" />
+      </a>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+      </div>
+      <div class="modal-body text-center fs-3">
+        Посмотрите наши чайные коллекции
+      </div>
+      <div class="modal-footer d-flex justify-content-center gap-3">
+        <button type="button" class="btn btn-lg btn-secondary" data-bs-dismiss="modal">Закрыть</button>
+        <a routerLink="/catalog"  data-bs-dismiss="modal" type="button" class="btn btn-lg btn-primary">Смотреть</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+

@@ -1,0 +1,32 @@
+<div class="col wow animate__fadeInUp hvr-float-shadow h-100">
+
+        <div class="card border border-light-subtle rounded-2 h-100">
+          <a href="{{tea.image}}" class="image-link">
+            <img
+              src="{{tea.image}}"
+              class="card-img-top"
+              alt="пакетики с чаем"
+            />
+          </a>
+          <div class="card-body p-4 d-flex flex-column justify-content-between">
+            <div>
+              <h5 class="card-title text-center text-md-start fw-bold mb-3">
+               {{tea.title}}
+              </h5>
+              <p class="card-text text-center text-md-start mb-4">
+                {{tea.description| truncate:255}}
+              </p>
+            </div>
+            <div class="d-grid col-md-6">
+              <a
+                type="button"
+                class="btn btn-lg btn-primary fs-6 hvr-float-shadow"
+               [routerLink]="['/catalog',tea.id]"
+              >
+                Подробнее
+            </a>
+            </div>
+          </div>
+        </div>
+        
+      </div>

@@ -1,1 +1,19 @@
-/* You can add global styles to this file, and also import other style files */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+app-root {
+  display: flex;
+  flex-direction: column;
+}
+app-order,
+app-pagetea {
+  flex-grow: 1;
+}
+
+
+
+input.ng-invalid.ng-dirty,
+input.ng-invalid.ng-touched {
+  border-color: red;
+}

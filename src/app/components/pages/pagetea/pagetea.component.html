@@ -1,0 +1,29 @@
+<section class="product pt-5 pb-5">
+  <div class="container">
+    <div class="row row-cols-1 row-cols-md-2 g-4 d-flex  justify-content-center align-items-center">
+      <div class="product_info col d-grid gap-1 col-12 col-md-6 ">
+        <h2 class="product_title text-center text-md-start fw-bold mb-3 w-100">
+          {{ tea.title }}
+        </h2>
+        <p class="product_price text-center text-md-start mb-4 w-100">
+         <span class="inline-block me-2 fs-3 ">Цена:</span><span class="fs-5"> {{ tea.price }} руб.</span>
+        </p>
+        <button
+          type="button"
+          class="btn btn-lg btn-primary fs-6 hvr-float-shadow"
+          (click)="addToCart(tea)"
+        >
+          Купить
+        </button>
+      </div>
+      <div class="product_image col">
+        <img src="{{ tea.image }}" class="card-img-top" alt="пакетики с чаем" />
+      </div>
+    </div>
+    <div class="row mt-5">
+        <p class="product_text text-center text-md-start mt-4 mb-4 fs-6">
+          {{ tea.description }}
+        </p>
+    </div>
+  </div>
+</section>

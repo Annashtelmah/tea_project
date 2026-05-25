@@ -1,0 +1,13 @@
+.product .product_image{
+height: 500px;
+}
+
+.product .product_image img{
+height: 100%;
+}
+
+@media screen and (max-width:1200px) {
+.product .product_image{
+height: 100%
+}
+}
