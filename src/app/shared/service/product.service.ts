@@ -1,5 +1,5 @@
 import { Injectable, OnInit } from '@angular/core';
-import { TeaType } from '../types/tea.type';
+import { TeaType } from '../../types/tea.type';
 import { HttpClient } from '@angular/common/http';
 import { Observable, tap } from 'rxjs';
 

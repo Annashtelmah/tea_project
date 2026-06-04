@@ -1,7 +1,7 @@
 import { HttpClient } from '@angular/common/http';
 import { Injectable } from '@angular/core';
 import { Observable } from 'rxjs';
-import { requestOrderType } from '../types/order.type';
+import { requestOrderType } from '../../types/order.type';
 
 @Injectable({
   providedIn: 'root'

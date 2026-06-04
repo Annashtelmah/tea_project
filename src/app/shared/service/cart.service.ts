@@ -1,5 +1,5 @@
 import { Injectable } from '@angular/core';
-import { TeaType } from '../types/tea.type';
+import { TeaType } from '../../types/tea.type';
 
 @Injectable({
   providedIn: 'root',

@@ -1,4 +1,3 @@
-
 <section>
   <div class="container pt-4 pb-4">
     <div class="slider pt-lg-5 pb-lg-5 wow animate__zoomIn">
@@ -11,21 +10,19 @@
   </div>
 </section>
 
-
-
 <section class="pt-4 pb-4">
   <div class="container pt-5 pb-5">
     <h2 class="text-center fw-bold text-black mb-5">
-      Ответы на часто задаваемые вопросы
+      Ответы на часто задаваемые вопросы:
     </h2>
     <div class="col-lg-8 mx-auto">
       <div id="accordion">
         <mat-accordion>
           <mat-expansion-panel expanded="true">
-            <mat-expansion-panel-header >
+            <mat-expansion-panel-header>
               <mat-panel-title>
                 <h3
-                  class="fw-bold  wow animate__headShake hvr-shadow-radial border-0"
+                  class="fw-bold wow animate__headShake hvr-shadow-radial border-0"
                   data-wow-offset="50"
                 >
                   Собираете ли вы подарочные боксы?
@@ -60,7 +57,7 @@
             <mat-expansion-panel-header>
               <mat-panel-title>
                 <h3
-                  class="fw-bold  wow animate__headShake hvr-shadow-radial border-0"
+                  class="fw-bold wow animate__headShake hvr-shadow-radial border-0"
                   data-wow-offset="50"
                 >
                   В какой срок осуществляется доставка?
@@ -78,7 +75,7 @@
             <mat-expansion-panel-header>
               <mat-panel-title>
                 <h3
-                  class="fw-bold  wow animate__headShake hvr-shadow-radial border-0"
+                  class="fw-bold wow animate__headShake hvr-shadow-radial border-0"
                   data-wow-offset="50"
                 >
                   Сколько у вас разновидностей чая?
@@ -115,26 +112,73 @@
   </div>
 </section>
 
-
-<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-  <div class="modal-dialog">
+<!-- <ng-template #popup let-modal>
+  <div
+    class=" "
+    id="exampleModal"
+    tabindex="-1"
+    aria-labelledby="exampleModalLabel"
+    aria-hidden="true"
+  >
     <div class="modal-content">
       <div class="modal-header">
-         <a class="navbar-brand"  routerLink="/">
-        <img src="../assets/images/Logo.png" alt="" />
-      </a>
-        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+        <a class="navbar-brand" routerLink="/">
+          <img src="../assets/images/Logo.png" alt="" />
+        </a>
+        <button
+          type="button"
+          class="btn-close"
+          aria-label="Закрыть"
+          (click)="modal.dismiss('Cross click')"
+        ></button>
       </div>
       <div class="modal-body text-center fs-3">
         Посмотрите наши чайные коллекции
       </div>
       <div class="modal-footer d-flex justify-content-center gap-3">
-        <button type="button" class="btn btn-lg btn-secondary" data-bs-dismiss="modal">Закрыть</button>
-        <a routerLink="/catalog"  data-bs-dismiss="modal" type="button" class="btn btn-lg btn-primary">Смотреть</a>
+        <button type="button" class="btn btn-lg btn-secondary" *ngbModalClose>
+          Закрыть
+        </button>
+        <a
+          routerLink="/catalog"
+          type="button"
+          class="btn btn-lg btn-primary"
+          *ngbModalClose
+          >Смотреть</a
+        >
       </div>
     </div>
   </div>
-</div>
+</ng-template> -->
 
-
-
+<ng-template #popup let-modalRef>
+  <div  tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog m-0">
+      <div class="modal-content">
+        <div class="modal-header">
+        <a class="navbar-brand" routerLink="/">
+          <img src="../assets/images/Logo.png" alt="" />
+        </a>
+        <button
+          type="button"
+          class="btn-close"
+          aria-label="Закрыть"
+          (click)="modalRef.dismiss('Cross click')"
+        ></button>
+      </div>
+      <div class="modal-body text-center fs-3">
+        Посмотрите наши чайные коллекции
+      </div>
+        
+        <div class="modal-footer d-flex justify-content-center gap-3">
+          <button type="button" class="btn btn-lg btn-secondary" (click)="modalRef.dismiss('Close button click')">
+            Закрыть
+          </button>
+          <a routerLink="/catalog" class="btn btn-lg btn-primary" (click)="modalRef.close('View catalog click')">
+            Смотреть
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</ng-template>

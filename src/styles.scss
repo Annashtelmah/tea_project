@@ -17,3 +17,6 @@ input.ng-invalid.ng-dirty,
 input.ng-invalid.ng-touched {
   border-color: red;
 }
+
+/* Importing Bootstrap SCSS file. */
+@import '~bootstrap/scss/bootstrap';

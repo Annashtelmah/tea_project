@@ -1,6 +1,6 @@
 import { HttpClient } from '@angular/common/http';
 import { Component, OnInit } from '@angular/core';
-import { ProductService } from 'src/app/service/product.service';
+import { ProductService } from 'src/app/shared/service/product.service';
 import { TeaType } from 'src/app/types/tea.type';
 
 @Component({

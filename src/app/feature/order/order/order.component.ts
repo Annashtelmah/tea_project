@@ -1,7 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { FormControl, FormGroup, Validators } from '@angular/forms';
-import { CartService } from 'src/app/service/cart.service';
-import { OrderService } from 'src/app/service/order.service';
+import { CartService } from 'src/app/shared/service/cart.service';
+import { OrderService } from 'src/app/shared/service/order.service';
 import { requestOrderType } from 'src/app/types/order.type';
 
 @Component({

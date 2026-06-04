@@ -1,7 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
-import { CartService } from 'src/app/service/cart.service';
-import { ProductService } from 'src/app/service/product.service';
+import { CartService } from 'src/app/shared/service/cart.service';
+import { ProductService } from 'src/app/shared/service/product.service';
 import { TeaType } from 'src/app/types/tea.type';
 
 @Component({
