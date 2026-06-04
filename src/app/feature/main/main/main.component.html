@@ -3,7 +3,7 @@
     <div class="slider pt-lg-5 pb-lg-5 wow animate__zoomIn">
       <swiper-container #swiperRef swiperElement [config]="config" init="true">
         <swiper-slide *ngFor="let slide of slides" class="slide">
-          <img src="../../../../assets/images/{{ slide }}" alt="Слайд" />
+          <img src="{{ imagePath}}assets/images/{{ slide }}" alt="Слайд" />
         </swiper-slide>
       </swiper-container>
     </div>
