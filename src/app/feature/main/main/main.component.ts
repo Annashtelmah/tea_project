@@ -11,6 +11,7 @@ import {
 import { NavigationEnd, Router } from '@angular/router';
 import { NgbModal, NgbModalRef } from '@ng-bootstrap/ng-bootstrap';
 import { Subject, takeUntil, timer } from 'rxjs';
+import { environment } from 'src/environments/environment';
 
 @Component({
   selector: 'app-main',
@@ -22,7 +23,7 @@ import { Subject, takeUntil, timer } from 'rxjs';
 export class MainComponent implements OnInit, OnDestroy, AfterViewInit {
   private destroy$ = new Subject<void>();
   //private modalInstance!: Modal;
-
+ imagePath:string=environment.imagePath;
   slides = ['chay1.png', 'chay2.png', 'chay3.png'];
   @ViewChild('swiperRef') swiperRef!: ElementRef;
   public config: any = {
